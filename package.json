@@ -1,0 +1,22 @@
+{
+  "name": "louisa-devops-class",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/louememandu/louisa-devops-class.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/louememandu/louisa-devops-class/issues"
+  },
+  "homepage": "https://github.com/louememandu/louisa-devops-class#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
